@@ -1,0 +1,160 @@
+{
+  "book_id": "enlightenment_french_naturalist_generational_conflict",
+  "title": "The Relic and the Specimen",
+  "tagline": "A father studies the living forest; his son is sent to Paris to catalogue the dead. Their conflict will define the very soul of Enlightenment science.",
+  "target_words": 70000,
+  "actual_words": 67099,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Empirical Observation vs. Theoretical Dogma",
+    "The Taxonomy of Belonging",
+    "Nature as a Web vs. Nature as a Ladder",
+    "The Heresy of Staying Local"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Letter in the River",
+      "words": 2796
+    },
+    {
+      "ch": 2,
+      "title": "The Nest's Last Inventory",
+      "words": 2796
+    },
+    {
+      "ch": 3,
+      "title": "The Road to Paris",
+      "words": 2796
+    },
+    {
+      "ch": 4,
+      "title": "The Cabinet of Curiosities",
+      "words": 2796
+    },
+    {
+      "ch": 5,
+      "title": "The Salon of Sharpened Tongues",
+      "words": 2796
+    },
+    {
+      "ch": 6,
+      "title": "A Theory of Generation",
+      "words": 2796
+    },
+    {
+      "ch": 7,
+      "title": "The Moth in the Lecture Hall",
+      "words": 2796
+    },
+    {
+      "ch": 8,
+      "title": "A Letter from the Limousin",
+      "words": 2796
+    },
+    {
+      "ch": 9,
+      "title": "The Anatomist's Dissection",
+      "words": 2796
+    },
+    {
+      "ch": 10,
+      "title": "Fossil and Faith",
+      "words": 2796
+    },
+    {
+      "ch": 11,
+      "title": "The Garden of Useful Plants",
+      "words": 2796
+    },
+    {
+      "ch": 12,
+      "title": "A Challenge of Classification",
+      "words": 2796
+    },
+    {
+      "ch": 13,
+      "title": "The Specimen Jar",
+      "words": 2796
+    },
+    {
+      "ch": 14,
+      "title": "Field Notes from a City",
+      "words": 2796
+    },
+    {
+      "ch": 15,
+      "title": "The Debate on Fluids",
+      "words": 2796
+    },
+    {
+      "ch": 16,
+      "title": "A Gift of Amber",
+      "words": 2796
+    },
+    {
+      "ch": 17,
+      "title": "The Academy's Verdict",
+      "words": 2796
+    },
+    {
+      "ch": 18,
+      "title": "A Sickness of Stone",
+      "words": 2796
+    },
+    {
+      "ch": 19,
+      "title": "The Return",
+      "words": 2796
+    },
+    {
+      "ch": 20,
+      "title": "The Changed Forest",
+      "words": 2796
+    },
+    {
+      "ch": 21,
+      "title": "The Unlabeled World",
+      "words": 2796
+    },
+    {
+      "ch": 22,
+      "title": "A New Taxonomy",
+      "words": 2796
+    },
+    {
+      "ch": 23,
+      "title": "The Last Collection",
+      "words": 2796
+    },
+    {
+      "ch": 24,
+      "title": "The Web, Not the Ladder",
+      "words": 2795
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a letter from Lucien in Paris to his father, describing a salon debate that left him disillusioned with theory.",
+      "Compose a journal entry from Étienne, documenting a single, complex interaction in the forest (e.g., predator/prey, symbiosis) that defies simple classification.",
+      "Draft a monologue for the cousin, Charles-Benoît, justifying his intervention as a necessary 'civilizing' of provincial genius.",
+      "Create a scene where Héloïse uses her medicinal herb knowledge to solve a problem that baffles both the empirical and theoretical naturalists."
+    ],
+    "technical": [
+      "Build an interactive 'Cabinet of Curiosities' webpage where users can click on specimens (e.g., 'Helix pomatia', 'geologist's hammer') to reveal quotes from the text about them.",
+      "Design a dual-column compare/contrast document template titled 'The Relic vs. The Specimen' for analyzing key philosophical conflicts in the novel."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Jean-Jacques Rousseau",
+      "Georges-Louis Leclerc, Comte de Buffon",
+      "Carl Linnaeus",
+      "Émilie du Châtelet"
+    ]
+  },
+  "cover_prompt": "[An elderly naturalist's weathered hand gently cradles a vibrant, bioluminescent fungus growing on a mossy log, while his other hand holds a precise, ink-dipped sketching quill poised over an open field journal], [in a dense, ancient European forest at twilight, where every surface teems with interconnected life; fungi networks glow softly, insects move along bark, and detailed botanical specimens encroach on the journal's pages, contrasting with a ghostly, translucent overlay of a curated Parisian cabinet of curiosities with pinned beetles and skeletal specimens], [in the hyper-detailed, luminous naturalism of Albrecht Dürer merged with the atmospheric, scholarly romanticism of Caspar David Friedrich], [book cover framing, a centered and intimate close-up on the hands and journal, with a shallow depth of field that blurs the forest into a living tapestry, the overlay of the cabinet subtly visible as a spectral double-exposure], [dramatic chiaroscuro lighting from a single lantern on the journal, casting deep shadows and illuminating the fungus's ethereal glow, with a color palette of rich forest greens, earthy browns, and warm parchment tones, pierced by cool blues and bone whites from the spectral collection], [masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev, natural lighting, photorealistic textures of paper, skin, wood, and moss, atmospheric perspective, symbolic juxtaposition]."
+}
